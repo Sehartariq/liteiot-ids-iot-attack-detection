@@ -139,3 +139,5 @@ class-balance beta, epochs, folds) are in `liteiot/config.py`.
 2. G. Hinton, O. Vinyals, J. Dean, "Distilling the knowledge in a neural network," arXiv:1503.02531, 2015.
 3. Y. Cui et al., "Class-balanced loss based on effective number of samples," CVPR 2019.
 4. G. Ke et al., "LightGBM: A highly efficient gradient boosting decision tree," NeurIPS 2017.
+
+https://github.com/user-attachments/assets/aaa6863c-f71a-4c82-8be9-b2785427ba0b
